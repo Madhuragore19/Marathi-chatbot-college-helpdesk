@@ -1,0 +1,137 @@
+{
+  "college_name": "Smt. Kashibai Navale College of Engineering (SKNCOE)",
+  "location": "Vadgaon Budruk, Pune, Maharashtra",
+  "affiliation": "Savitribai Phule Pune University (SPPU)",
+  "approval": "Approved by AICTE and affiliated to Savitribai Phule Pune University",
+  "official_website": "https://cms.sinhgad.edu/sinhgad_engineering_institutes/skncoe_vadgaon/institute_details.aspx",
+
+  "about_college": "Smt. Kashibai Navale College of Engineering (SKNCOE) is a reputed engineering institute located in Pune, Maharashtra. The college offers undergraduate programs in multiple engineering disciplines and focuses on academic excellence, industry exposure, and overall student development.",
+
+  "admissions": {
+    "process": [
+      "Admission through MHT-CET",
+      "Admission through CAP Rounds conducted by the Government of Maharashtra",
+      "Lateral Entry available for Diploma students as per norms"
+    ],
+    "required_documents": [
+      "CET Scorecard",
+      "10th Marksheet",
+      "12th Marksheet",
+      "Leaving Certificate",
+      "Caste Certificate (if applicable)",
+      "Income Certificate (if applicable)"
+    ],
+    "note": "Students are advised to visit the official website for detailed admission information."
+  },
+
+  "courses_offered": [
+    "Computer Engineering",
+    "Information Technology",
+    "Artificial Intelligence & Data Science",
+    "Mechanical Engineering",
+    "Civil Engineering",
+    "Electronics & Telecommunication Engineering"
+  ],
+
+  "student_intake": {
+    "Computer Engineering": "Approx. 180 seats",
+    "Information Technology": "Approx. 120 seats",
+    "Artificial Intelligence & Data Science": "Approx. 60–120 seats",
+    "Mechanical Engineering": "Approx. 120 seats",
+    "Civil Engineering": "Approx. 60–120 seats",
+    "Electronics & Telecommunication Engineering": "Approx. 120 seats",
+    "note": "Intake capacity may vary each academic year as per AICTE approval."
+  },
+
+  "department_facilities": {
+    "Computer Engineering": [
+      "Programming and Development Labs",
+      "Project Guidance Support",
+      "Technical Workshops"
+    ],
+    "Artificial Intelligence & Data Science": [
+      "Artificial Intelligence and Machine Learning Labs",
+      "Data Science Projects",
+      "Industry-Oriented Training"
+    ],
+    "Mechanical Engineering": [
+      "Mechanical Workshops",
+      "CAD/CAM Laboratories",
+      "Industrial Visits"
+    ],
+    "Civil Engineering": [
+      "Surveying Lab",
+      "Structural Analysis Lab",
+      "Field Training"
+    ]
+  },
+
+  "academic_pattern": {
+    "university": "Savitribai Phule Pune University",
+    "evaluation": [
+      "Internal Assessment",
+      "Practical Examinations",
+      "End Semester University Examination"
+    ],
+    "attendance_requirement": "Minimum 75% attendance as per university norms",
+    "college_timings": "Generally from 9:00 AM to 5:00 PM (may vary by department)"
+  },
+
+  "fee_information": "Fee structure varies according to category (Open/OBC/SC/ST). Students should confirm exact fee details from the official website or college administration.",
+
+  "scholarships": [
+    "EBC Scholarship",
+    "SC/ST Scholarship",
+    "OBC Scholarship",
+    "Minority Scholarship"
+  ],
+
+  "placements": {
+    "average_package": "4–6 LPA (may vary each year)",
+    "highest_package": "Varies each academic year",
+    "top_recruiters": [
+      "TCS",
+      "Infosys",
+      "Capgemini",
+      "Cognizant",
+      "Accenture"
+    ],
+    "placement_support": [
+      "Aptitude Training",
+      "Technical Skill Development",
+      "Mock Interviews",
+      "Resume Building Guidance"
+    ]
+  },
+
+  "internship_and_training_support": [
+    "Internship guidance programs",
+    "Industrial visits",
+    "Skill development workshops",
+    "Industry collaboration activities"
+  ],
+
+  "facilities": [
+    "Separate hostel facilities for boys and girls",
+    "Central Library",
+    "Digital Library",
+    "WiFi-enabled campus",
+    "Sports ground",
+    "Gym facilities",
+    "Canteen and cafeteria",
+    "Auditorium",
+    "Well-equipped laboratories"
+  ],
+
+  "transport_facility": "Bus facility available for selected routes.",
+
+  "student_activities": [
+    "Technical events",
+    "Hackathons",
+    "Cultural programs",
+    "Student clubs",
+    "NSS activities"
+  ],
+
+  "contact_information": "For latest announcements, academic calendar, admission updates, and contact details, students are advised to visit the official website."
+}
